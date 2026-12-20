@@ -1,0 +1,9 @@
+Career transition notes
+
+Moving into data analytics: build SQL foundations (joins, grouping, window functions), practice Python and pandas, learn one dashboard tool, and complete two projects that answer real questions. Explain the question, data cleaning, method, result, and limitations. Apply for internships and junior analyst roles while asking for feedback.
+
+Interview preparation: prepare concise examples using situation, action, and result. Be ready to explain tradeoffs and what you would improve. If you do not know an answer, state what you know and how you would investigate it.
+
+Portfolio guidance: show reproducible work, readable documentation, and a clear outcome. Avoid publishing private or personally identifying data. Tailor the project description to the role while keeping claims accurate.
+
+Resume guidance: use specific action verbs, quantify outcomes only when you can support the numbers, and place the most relevant skills and projects where they are easy to find. Do not claim skills or experience you do not have.

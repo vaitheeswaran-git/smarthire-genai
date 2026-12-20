@@ -1,0 +1,9 @@
+id,title,company,location,description,skills
+J001,Junior Data Analyst,Northstar Analytics,Bengaluru,"Analyze business datasets, build dashboards, write SQL queries, and explain findings to product teams. Requires Python, SQL, Excel, and visualization experience.",Python;SQL;Excel;Power BI;Statistics
+J002,Machine Learning Intern,Blue Oak Labs,Remote,"Prepare datasets, train baseline classification and regression models, evaluate experiments, and document results with support from senior engineers.",Python;scikit-learn;Pandas;Statistics;Git
+J003,Frontend Developer,Pixel Harbor,Hyderabad,"Build accessible responsive web interfaces, collaborate with design, and maintain component libraries. Familiarity with modern JavaScript and React is expected.",JavaScript;React;HTML;CSS;Accessibility
+J004,Backend Software Engineer,Quarry Systems,Chennai,"Develop APIs and data services, write tests, review code, and troubleshoot production issues in a collaborative engineering team.",Python;FastAPI;SQL;Docker;Git
+J005,Product Operations Associate,Kindred Market,Pune,"Coordinate product launches, analyze user feedback, maintain operational dashboards, and work across support, product, and marketing teams.",Communication;Excel;SQL;Project management;Analysis
+J006,Cloud Support Associate,Cloudline,Remote,"Help customers troubleshoot cloud deployments, automate repeat tasks, document solutions, and escalate complex incidents clearly.",Linux;Networking;Python;AWS;Communication
+J007,UX Research Assistant,Common Ground,Bengaluru,"Plan user interviews, synthesize qualitative feedback, support usability studies, and present clear findings to product designers.",Research;Interviewing;Figma;Communication;Analysis
+J008,Data Engineer Associate,Meridian Data,Noida,"Build reliable batch pipelines, transform warehouse data, monitor data quality, and collaborate with analysts on trusted datasets.",SQL;Python;ETL;Airflow;Data modeling
